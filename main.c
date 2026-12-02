@@ -57,7 +57,7 @@
 
 /* Assign the ADC interrupt number and priority */
 #define ADC_IRQ_NUM             (NvicMux2_IRQn)
-#define ADC_INTR_NUM            ((ADC_IRQ_NUM << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | ADC_CH0_IRQ)
+#define ADC_INTR_NUM            ((cy_sysint_int_src_t)((ADC_IRQ_NUM << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | ADC_CH0_IRQ))
 #define ADC_INTR_PRIORITY       (7u)
 
 /* Event generator comparator structure number */
@@ -71,7 +71,7 @@
 
 /* Assign the EVTGEN interrupt number and priority */
 #define EVTGEN_IRQ_NUM          (NvicMux3_IRQn)
-#define EVTGEN_INTR_NUM         ((EVTGEN_IRQ_NUM << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | EVTGEN_IRQ)
+#define EVTGEN_INTR_NUM         ((cy_sysint_int_src_t)((EVTGEN_IRQ_NUM << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | EVTGEN_IRQ))
 #define EVTGEN_INTR_PRIORITY    (7u)
 
 /*******************************************************************************
